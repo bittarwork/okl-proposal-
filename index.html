@@ -804,7 +804,7 @@
 
     .proto-apps {
       display: grid;
-      grid-template-columns: 1fr 1fr;
+      grid-template-columns: 1fr;
       gap: 0.7rem;
     }
 
@@ -851,8 +851,6 @@
 
     .proto-app-btn[data-app="client"] .proto-app-icon { background: linear-gradient(145deg, #2f8f63, #1f6b4a); }
     .proto-app-btn[data-app="driver"] .proto-app-icon { background: linear-gradient(145deg, #3d6f8f, #2a5570); }
-    .proto-app-btn[data-app="store"] .proto-app-icon { background: linear-gradient(145deg, #c4923d, #9a6f24); }
-    .proto-app-btn[data-app="school"] .proto-app-icon { background: linear-gradient(145deg, #6a5a8f, #4f4270); }
 
     .proto-app-btn strong {
       display: block;
@@ -1807,10 +1805,6 @@
         height: min(78vh, 680px);
       }
 
-      .proto-apps {
-        grid-template-columns: 1fr 1fr;
-      }
-
       .proto-app-btn {
         min-height: 78px;
         padding: 0.75rem;
@@ -1908,8 +1902,8 @@
             <span>طلاب · بضائع شركات · طلبات متاجر</span>
           </div>
           <div class="summary-item">
-            <strong>5 واجهات تشغيل</strong>
-            <span>عميل · سائق · متجر · مدرسة · إدارة</span>
+            <strong>3 واجهات تشغيل</strong>
+            <span>تطبيق عميل · تطبيق سائق · لوحة إدارة</span>
           </div>
           <div class="summary-item">
             <strong>خطة 8 أشهر</strong>
@@ -2008,8 +2002,8 @@
             <h3>اشتراكات نقل الطلاب</h3>
             <p>
               هذه الخدمة مخصصة لنقل الطلاب بشكل منتظم، مو كطلب لمرة واحدة فقط.
-              الأهل يقدرون يشتركوا مباشرة من التطبيق. وفي بعض المدارس،
-              يكون في حساب خاص للمدرسة حتى تتابع طلابها.
+              الأهل يقدرون يشتركوا مباشرة من تطبيق العميل،
+              ومتابعة المدارس والطلاب بشكل إداري تصير من لوحة الإدارة.
             </p>
             <p style="margin-top:0.8rem">
               كمان في حالات معيّنة الشركة تستلم الطالب من المدرسة مباشرة،
@@ -2034,7 +2028,7 @@
                 <li>السائق يأكّد صعود الطالب</li>
                 <li>السائق يأكّد نزول الطالب</li>
                 <li>الأهل يستلمون إشعاراً عند الأحداث المهمة</li>
-                <li>المدرسة تقدر تتابع طلابها من حسابها</li>
+                <li>متابعة الطلاب والمدارس من لوحة الإدارة</li>
               </ul>
               <div class="example-box">
                 <strong>مثال</strong>
@@ -2125,8 +2119,8 @@
               <h3>كيف بينرفع الطلب؟</h3>
               <p>من البداية في طريقتين:</p>
               <ul class="list">
-                <li><strong>إدخال يدوي:</strong> المتجر يكتب الطلب طلباً طلباً من تطبيقه</li>
-                <li><strong>رفع ملف Excel:</strong> إذا عنده مجموعة طلبات، يرفعها دفعة واحدة</li>
+                <li><strong>إدخال يدوي:</strong> من لوحة الإدارة، طلباً طلباً</li>
+                <li><strong>رفع ملف Excel:</strong> إذا في مجموعة طلبات، تنرفع دفعة واحدة من اللوحة</li>
               </ul>
               <div class="example-box">
                 <strong>ليش Excel مهم؟</strong>
@@ -2158,7 +2152,7 @@
       <div class="container">
         <div class="section-head reveal">
           <h2>ثالثاً: مين رح يستخدم النظام؟</h2>
-          <p>كل جهة إلها واجهة خاصة، حتى ما تختلط الصلاحيات ولا يتعقّد الاستخدام.</p>
+          <p>تطبيق للعميل، وتطبيق للسائق، ولوحة إدارة ويب لكل التشغيل بما فيه المتاجر والمدارس.</p>
         </div>
 
         <div class="grid-2">
@@ -2192,55 +2186,26 @@
             </ul>
           </article>
 
-          <article class="person-card reveal">
-            <span class="tag">3</span>
-            <h3>تطبيق المتجر</h3>
-            <p>
-              خاص بالمتاجر اللي تريد توصيل طلباتها داخل دمشق.
-              هدفه تسريع إدخال الطلبات ومتابعة وصولها للزبون.
-            </p>
-            <ul class="list">
-              <li>إنشاء طلب يدوياً</li>
-              <li>رفع مجموعة طلبات من ملف Excel</li>
-              <li>متابعة حالة كل طلب</li>
-              <li>مراجعة سجل التوصيلات</li>
-            </ul>
-          </article>
-
-          <article class="person-card reveal">
-            <span class="tag">4</span>
-            <h3>تطبيق المدرسة</h3>
-            <p>
-              بعض المدارس تحتاج حساب متابعة، خصوصاً إذا عدد الطلاب كبير
-              أو إذا الاستلام بيصير من المدرسة نفسها.
-            </p>
-            <ul class="list">
-              <li>تشوف الطلاب المرتبطين بها</li>
-              <li>تتابع خطوط السير والمواعيد</li>
-              <li>تشوف حالات الصعود والنزول</li>
-              <li>تراجع الوضع اليومي بشكل مرتب</li>
-            </ul>
-          </article>
         </div>
 
         <article class="card reveal" style="margin-top:1rem">
-          <span class="tag ink">بالإضافة لذلك</span>
-          <h3>لوحة إدارة على الكمبيوتر للمتابعة الكاملة</h3>
+          <span class="tag ink">لوحة الإدارة على الويب</span>
+          <h3>غرفة التحكم لكل التشغيل اليومي</h3>
           <p>
-            الإدارة ما راح تشتغل من نفس تطبيق الزبون أو السائق.
-            عندها لوحة خاصة على الويب، مثل غرفة تحكم، ومنها تدير التشغيل اليومي:
+            بدل تطبيقات منفصلة للمتجر والمدرسة، إدارة طلبات المتاجر ومتابعة الطلاب والمدارس
+            تصير من لوحة الإدارة على الويب. هالشي يبسّط المشروع ويبقي التحكم بيد الشركة.
           </p>
           <ul class="list">
-            <li>إضافة الشركات والمتاجر والمدارس والمستخدمين</li>
-            <li>تحديد قواعد حساب أجرة التوصيل</li>
-            <li>توزيع المهام على السائقين والسيارات</li>
-            <li>متابعة كل الطلبات والخدمات من مكان واحد</li>
-            <li>الرجوع للتقارير والسجلات والفواتير</li>
+            <li>إدارة الشركات والمتاجر والمدارس والمستخدمين</li>
+            <li>إدخال طلبات المتاجر يدوياً أو من ملف Excel</li>
+            <li>متابعة اشتراكات الطلاب وخطوط السير وحالات الصعود والنزول</li>
+            <li>تحديد قواعد التسعير وتوزيع المهام على السائقين</li>
+            <li>التقارير والسجلات والفواتير من مكان واحد</li>
           </ul>
           <div class="example-box">
             <strong>ببساطة</strong>
-            التطبيقات الأربعة للاستخدام اليومي لكل طرف،
-            ولوحة الإدارة هي المكان اللي منه الشركة تشغّل المنظومة كلها.
+            على الموبايل: تطبيق للعميل وتطبيق للسائق.
+            وعلى الكمبيوتر: لوحة إدارة تشغّل منها الشركة كل شيء، بما فيه المتاجر والمدارس.
           </div>
         </article>
 
@@ -2248,9 +2213,9 @@
           <span class="tag gold">على أي أجهزة؟</span>
           <h3>الموبايل والكمبيوتر معاً</h3>
           <p>
-            النظام راح يشتغل على الجوال بنسخ أندرويد وآيفون،
-            وكمان على الويب حيث يلزم، خصوصاً لوحة الإدارة.
-            الهدف إن كل شخص يدخل بسهولة من الجهاز المناسب لشغله.
+            تطبيقا العميل والسائق يشتغلان على أندرويد وآيفون،
+            ولوحة الإدارة على الويب من الكمبيوتر.
+            الهدف إن كل طرف يدخل من الجهاز الأنسب لشغله بدون تعقيد زيادة.
           </p>
         </article>
       </div>
@@ -2282,20 +2247,6 @@
                 <div>
                   <strong>تطبيق السائق</strong>
                   <span>المهام اليومية والتنفيذ</span>
-                </div>
-              </button>
-              <button class="proto-app-btn" type="button" data-app="store">
-                <div class="proto-app-icon">م</div>
-                <div>
-                  <strong>تطبيق المتجر</strong>
-                  <span>طلبات توصيل داخل دمشق</span>
-                </div>
-              </button>
-              <button class="proto-app-btn" type="button" data-app="school">
-                <div class="proto-app-icon">د</div>
-                <div>
-                  <strong>تطبيق المدرسة</strong>
-                  <span>متابعة الطلاب والرحلات</span>
                 </div>
               </button>
             </div>
@@ -2505,7 +2456,7 @@
           <p>
             كلفة تطوير النظام المتفق عليه هي ثمانية آلاف دولار أمريكي (8,000 دولار)
             على مدى ثمانية أشهر. هذا المبلغ يغطي تحليل الفكرة، تصميم الواجهات،
-            بناء التطبيقات الأربعة، لوحة الإدارة، قناة الربط مع الأنظمة الخارجية،
+            بناء تطبيقي العميل والسائق، لوحة الإدارة، قناة الربط مع الأنظمة الخارجية،
             وتنفيذ الخدمات الثلاث ضمن الخطة الزمنية المذكورة في هذا العرض.
           </p>
           <div class="cost-amount">
@@ -2528,7 +2479,8 @@
               نسخة تشغيل أولية خلال أربعة أشهر، ثم استكمال وتحسين حتى اكتمال المشروع خلال ثمانية أشهر.
             </p>
             <ul class="list">
-              <li>تطبيقات العميل والسائق والمتجر والمدرسة</li>
+              <li>تطبيق العميل وتطبيق السائق</li>
+              <li>لوحة إدارة ويب للمتاجر والمدارس والتشغيل اليومي</li>
               <li>لوحة إدارة ويب لتشغيل الشركة يومياً</li>
               <li>الخدمات الثلاث: طلاب، بضائع شركات، طلبات متاجر</li>
               <li>قواعد التسعير والمتابعة والسجلات الأساسية</li>
@@ -2673,9 +2625,7 @@
             <ul class="list">
               <li>تطبيق للعميل</li>
               <li>تطبيق للسائق</li>
-              <li>تطبيق للمتجر</li>
-              <li>تطبيق للمدرسة</li>
-              <li>لوحة إدارة ويب</li>
+              <li>لوحة إدارة ويب (بما فيها المتاجر والمدارس)</li>
               <li>قناة ربط للمتاجر أو الأنظمة الخارجية</li>
               <li>الخدمات الثلاث المتفق عليها</li>
               <li>حساب الأجرة تلقائياً حسب قواعد الإدارة</li>
@@ -2849,26 +2799,6 @@
         hint: "افتح مهمة طلاب أو توصيل متجر، ثم أكّد التنفيذ كما يحدث في الميدان.",
         tries: ["مهمة طلاب", "توصيل متجر", "مسار اليوم"],
       },
-      store: {
-        label: "تطبيق المتجر",
-        user: "متجر الياسمين",
-        role: "توصيل داخل دمشق",
-        chip: "متجر",
-        avatar: "م",
-        color: "#9a6f24",
-        hint: "أنشئ طلباً يدوياً أو ارفع ملف Excel، وبعدها تابع حالة التوصيل.",
-        tries: ["طلب جديد", "رفع Excel", "تفاصيل طلب"],
-      },
-      school: {
-        label: "تطبيق المدرسة",
-        user: "مدرسة الأمل",
-        role: "حساب متابعة",
-        chip: "اليوم الدراسي",
-        avatar: "د",
-        color: "#4f4270",
-        hint: "راجع ملخص اليوم، ثم ادخل على طالب أو خط سير لتشوف المتابعة الإدارية.",
-        tries: ["ملخص اليوم", "قائمة الطلاب", "خطوط السير"],
-      },
     };
 
     const protoState = {
@@ -2877,7 +2807,6 @@
       tab: "home",
       freightApproved: false,
       studentBoarded: false,
-      storeCreated: false,
     };
 
     const icons = {
@@ -3116,153 +3045,6 @@
         `,
       },
 
-      store: {
-        home: () => `
-          <div class="p-title">طلبات المتجر</div>
-          <div class="p-sub">توصيل داخل دمشق فقط</div>
-          <div class="p-actions" style="margin-top:0;margin-bottom:0.8rem">
-            <button class="p-btn primary" type="button" data-go="new-order">إنشاء طلب جديد</button>
-            <button class="p-btn secondary" type="button" data-go="excel">رفع طلبات من Excel</button>
-          </div>
-          <div class="p-section-label">الطلبات الحالية</div>
-          ${tapCard("order-detail", "#", "gold", "طلب #1284 · رامي الحسن", "المالكي · 42 € · دفع عند الاستلام", `<div class="p-row"><span class="p-badge warn">مع السائق</span><span>تفاصيل</span></div>`)}
-          <div class="p-card p-card-static">
-            <h4>طلب #1281 · لينا عبود</h4>
-            <p>أبو رمانة · تم التسليم</p>
-            <div class="p-row"><span class="p-badge ok">مكتمل</span><span>اليوم</span></div>
-          </div>
-        `,
-        "new-order": () => `
-          <button class="p-back" type="button" data-go="home" data-tab="home">› رجوع</button>
-          <div class="p-title">طلب توصيل جديد</div>
-          <div class="p-sub">أدخل بيانات الزبون بسرعة</div>
-          <div class="p-field"><label>اسم الزبون</label><input value="نور الخطيب" readonly /></div>
-          <div class="p-field"><label>رقم الهاتف</label><input value="0944 000 000" readonly /></div>
-          <div class="p-field"><label>العنوان داخل دمشق</label><input value="الشعلان · بناء الياسمين" readonly /></div>
-          <div class="p-field"><label>قيمة الطلب</label><input value="27 €" readonly /></div>
-          <div class="p-field"><label>ملاحظات التوصيل</label><textarea readonly>الدفع عند الاستلام · الطابق 3</textarea></div>
-          <div class="p-actions">
-            <button class="p-btn primary" type="button" data-action="create-store-order">إرسال للسائقين</button>
-          </div>
-        `,
-        excel: () => `
-          <button class="p-back" type="button" data-go="home" data-tab="home">› رجوع</button>
-          <div class="p-title">رفع من Excel</div>
-          <div class="p-sub">مناسب لمجموعة طلبات دفعة واحدة</div>
-          <div class="p-card p-card-static">
-            <h4>orders-today.xlsx</h4>
-            <p>العنوان · الهاتف · قيمة الطلب · ملاحظات التوصيل</p>
-            <div class="p-row"><span class="p-badge">8 صفوف جاهزة</span><span>تجريبي</span></div>
-          </div>
-          <div class="p-actions">
-            <button class="p-btn primary" type="button" data-action="upload-excel">تأكيد الرفع التجريبي</button>
-            <button class="p-btn secondary" type="button" data-go="home">رجوع</button>
-          </div>
-        `,
-        "order-detail": () => `
-          <button class="p-back" type="button" data-go="home" data-tab="home">› رجوع</button>
-          <div class="p-title">تفاصيل الطلب</div>
-          <div class="p-sub">طلب #1284</div>
-          <div class="p-card p-card-static">
-            <h4>رامي الحسن</h4>
-            <p>المالكي · قرب الحديقة</p>
-            <p>42 € · الدفع عند الاستلام</p>
-            <div class="p-timeline">
-              <div class="p-tl-item done"><i></i><div>تم إنشاء الطلب</div></div>
-              <div class="p-tl-item done"><i></i><div>استلمه السائق</div></div>
-              <div class="p-tl-item current"><i></i><div>في الطريق للزبون</div></div>
-              <div class="p-tl-item"><i></i><div>تم التسليم</div></div>
-            </div>
-          </div>
-        `,
-        history: () => `
-          <div class="p-title">السجل</div>
-          <div class="p-sub">آخر التوصيلات المكتملة والجديدة</div>
-          <div class="p-card p-card-static"><h4>#1281 · لينا عبود</h4><p>مكتمل · اليوم</p></div>
-          <div class="p-card p-card-static"><h4>#1277 · حي المزة</h4><p>مكتمل · أمس</p></div>
-          ${protoState.storeCreated ? `<div class="p-card p-card-static"><h4>#1288 · نور الخطيب</h4><p>جديد · بانتظار السائق</p><div class="p-row"><span class="p-badge warn">جديد</span><span>اليوم</span></div></div>` : ""}
-        `,
-        account: () => `
-          <div class="p-title">حساب المتجر</div>
-          <div class="p-sub">متجر الياسمين · دمشق</div>
-          <div class="p-card p-card-static">
-            <h4>نطاق الخدمة</h4>
-            <p>التوصيل متاح داخل دمشق فقط</p>
-            <div class="p-row"><span class="p-badge">مفعّل</span><span>بدون دفع إلكتروني حالياً</span></div>
-          </div>
-        `,
-      },
-
-      school: {
-        home: () => `
-          <div class="p-title">لوحة المدرسة</div>
-          <div class="p-sub">متابعة يومية مرتبة بدون تشويش</div>
-          <div class="p-stats">
-            <div class="p-stat"><strong>18</strong><span>طلاب</span></div>
-            <div class="p-stat"><strong>${protoState.studentBoarded ? "12" : "11"}</strong><span>صعدوا</span></div>
-            <div class="p-stat"><strong>${protoState.studentBoarded ? "6" : "7"}</strong><span>بانتظار</span></div>
-          </div>
-          ${tapCard("students", "ط", "purple", "قائمة الطلاب", "الأسماء · الخطوط · الحالة", "", "students")}
-          ${tapCard("routes", "خ", "blue", "خطوط السير اليوم", "المزة · أبو رمانة · كفرسوسة", "", "home")}
-        `,
-        students: () => `
-          <button class="p-back" type="button" data-go="home" data-tab="home">› رجوع</button>
-          <div class="p-title">الطلاب</div>
-          <div class="p-sub">المرتبطون بحساب المدرسة</div>
-          ${tapCard("student-detail", "س", "purple", "سارة أحمد", "خط المزة · استلام من المدرسة مساءً", `<div class="p-row"><span class="p-badge ${protoState.studentBoarded ? "ok" : "warn"}">${protoState.studentBoarded ? "صعدت" : "بانتظار الصعود"}</span><span>تفاصيل</span></div>`, "students")}
-          <div class="p-card p-card-static">
-            <h4>كريم منصور</h4>
-            <p>خط أبو رمانة</p>
-            <div class="p-row"><span class="p-badge ok">صعد</span><span>07:10</span></div>
-          </div>
-          <div class="p-card p-card-static">
-            <h4>لينا حمدان</h4>
-            <p>خط كفرسوسة</p>
-            <div class="p-row"><span class="p-badge muted">لم يبدأ بعد</span><span>07:30</span></div>
-          </div>
-        `,
-        "student-detail": () => `
-          <button class="p-back" type="button" data-go="students" data-tab="students">› رجوع</button>
-          <div class="p-title">سارة أحمد</div>
-          <div class="p-sub">تفاصيل المتابعة اليومية</div>
-          <div class="p-card p-card-static">
-            <h4>خط السير</h4>
-            <p>المزة → مدرسة الأمل</p>
-            <p>الصباح 07:15 · العودة 13:30</p>
-            <p>المسموح بالاستلام: الأم · العم خالد</p>
-          </div>
-          <div class="p-card p-card-static">
-            <h4>آخر تحديث</h4>
-            <p>${protoState.studentBoarded ? "تم تأكيد الصعود من السائق" : "ما زال بانتظار تأكيد السائق"}</p>
-          </div>
-        `,
-        routes: () => `
-          <div class="p-title">خطوط السير</div>
-          <div class="p-sub">الرحلات المرتبطة بالمدرسة</div>
-          <div class="p-card p-card-static">
-            <h4>خط المزة</h4>
-            <p>6 طلاب · سائق أبو محمد</p>
-            <div class="p-row"><span class="p-badge warn">جاري</span><span>07:15</span></div>
-          </div>
-          <div class="p-card p-card-static">
-            <h4>خط أبو رمانة</h4>
-            <p>5 طلاب · سائق أبو علي</p>
-            <div class="p-row"><span class="p-badge ok">انطلق</span><span>07:05</span></div>
-          </div>
-        `,
-        alerts: () => `
-          <div class="p-title">تنبيهات المدرسة</div>
-          <div class="p-sub">أحداث مهمة للإدارة المدرسية</div>
-          <div class="p-card p-card-static">
-            <h4>تحديث صعود على خط المزة</h4>
-            <p>${protoState.studentBoarded ? "سارة أحمد صعدت" : "بانتظار تأكيد جديد"}</p>
-          </div>
-          <div class="p-card p-card-static">
-            <h4>تذكير تشغيلي</h4>
-            <p>بعض الطلاب يُستلمون من المدرسة مباشرة وليس من الأهل</p>
-          </div>
-        `,
-      },
     };
 
     const bottomMaps = {
@@ -3275,16 +3057,6 @@
         { id: "home", label: "مهامي", screen: "home", icon: "list" },
         { id: "map", label: "المسار", screen: "map", icon: "map" },
         { id: "profile", label: "حسابي", screen: "profile", icon: "user" },
-      ],
-      store: [
-        { id: "home", label: "الطلبات", screen: "home", icon: "box" },
-        { id: "history", label: "السجل", screen: "history", icon: "list" },
-        { id: "account", label: "الحساب", screen: "account", icon: "user" },
-      ],
-      school: [
-        { id: "home", label: "اليوم", screen: "home", icon: "home" },
-        { id: "students", label: "الطلاب", screen: "students", icon: "list" },
-        { id: "alerts", label: "تنبيهات", screen: "alerts", icon: "bell" },
       ],
     };
 
@@ -3353,17 +3125,6 @@
         }
         if (action === "delay-store") {
           showToast("تم تسجيل تأجيل مع ملاحظة");
-          return;
-        }
-        if (action === "create-store-order") {
-          protoState.storeCreated = true;
-          showToast("تم إرسال الطلب لقائمة السائقين");
-          go("home", "home");
-          return;
-        }
-        if (action === "upload-excel") {
-          showToast("تم رفع 8 طلبات تجريبية من الملف");
-          go("home", "home");
           return;
         }
       }
